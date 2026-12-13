@@ -1,7 +1,7 @@
 # 🚀 OpenSourceVibeCoded
 
 <p align="center">
-  <img src="assets/banner.png" alt="OpenSourceVibeCoded Banner" width="100%">
+  <img src="profile/logo.png" alt="OpenSourceVibeCoded Banner" width="100%">
 </p>
 
 <h3 align="center">Ideas into Code. Code for Everyone.</h3>
